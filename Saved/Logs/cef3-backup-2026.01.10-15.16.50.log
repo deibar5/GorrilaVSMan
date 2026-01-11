@@ -1,0 +1,15 @@
+[16608:2984:0110/143507.135:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[16608:7156:0110/143507.191:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[16608:2984:0110/143507.209:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[18704:32496:0110/143514.923:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-A12037336BDEC2EC48A88CF9A6DFE371 will be ignored
+[16608:15656:0110/143516.983:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[16608:2984:0110/143517.217:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[16608:2984:0110/143517.217:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[16608:2984:0110/143517.218:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[16608:2984:0110/143517.218:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[16608:15656:0110/143517.225:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[8220:13284:0110/143727.559:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[8220:13284:0110/143727.560:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[24420:31660:0110/164759.254:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame D-485FABBF790E96B85F921D4215270AF5 will be ignored
+[11984:11700:0110/171650.377:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[16608:32564:0110/171650.384:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.

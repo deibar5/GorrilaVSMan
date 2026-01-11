@@ -1,0 +1,12 @@
+[19000:27356:0108/154837.553:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[19000:6444:0108/154837.644:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[19000:27356:0108/154837.676:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[19000:27356:0108/154849.915:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[19000:27356:0108/154849.915:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[19000:27356:0108/154849.916:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[19000:27356:0108/154849.916:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[19000:6208:0108/154850.416:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[12960:23504:0108/155101.208:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 6-039B294942E2354DD624B6C5BE83F591 will be ignored
+[6280:6180:0108/155101.541:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[6280:6180:0108/155101.541:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[19000:27356:0108/164344.606:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
